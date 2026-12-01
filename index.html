@@ -179,6 +179,27 @@
         .instagram {
             background-color: #E1306C;
         }
+
+        /* Seletor de idioma PT | EN */
+        .lang-btn {
+            color: #a1a1aa;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            cursor: pointer;
+            transition: color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .lang-btn:hover {
+            color: #ffffff;
+        }
+
+        .lang-btn.active {
+            color: #ffffff;
+            background-color: rgba(225, 29, 72, 0.25);
+            border: 1px solid rgba(225, 29, 72, 0.5);
+        }
     </style>
 </head>
 
@@ -249,6 +270,14 @@
                         class="px-5 py-2.5 rounded-lg bg-crimson hover:bg-crimsonDark text-white text-sm font-semibold tracking-wide transition-all shadow-lg shadow-crimson/25">
                         Contato / Shows
                     </a>
+
+                    <!-- Seletor de idioma PT | EN -->
+                    <div class="flex items-center gap-0.5 text-xs font-bold tracking-widest ml-1" role="group"
+                        aria-label="Idioma / Language">
+                        <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+                        <span class="text-zinc-600">|</span>
+                        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                    </div>
                 </nav>
 
                 <!-- Botão Menu Mobile -->
@@ -308,6 +337,14 @@
             <a href="#contato"
                 class="mobile-link block w-full text-center py-3 rounded-xl bg-crimson text-white font-semibold">Contato
                 & Shows</a>
+
+            <!-- Seletor de idioma PT | EN Mobile -->
+            <div class="flex items-center justify-center gap-1 pt-2 text-sm font-bold tracking-widest" role="group"
+                aria-label="Idioma / Language">
+                <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+                <span class="text-zinc-600">|</span>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
         </div>
     </header>
 
@@ -418,11 +455,11 @@
                         <p>
                             Após <strong class="text-white">12 anos de hiato</strong> desde sua última apresentação em
                             2014, a Legadema protagonizou um retorno histórico em <strong class="text-crimson">09 de
-                                setembro de 2026</strong>, lotando a icônica <strong class="text-white">Toca do
+                                setembro de 2026</strong> no BrewPUB <strong class="text-white">Toca do
                                 Sapo</strong> em João Pessoa. Agora, em plena atividade, a banda trabalha na gravação de
                             seu <strong class="text-amberMetal">segundo álbum de estúdio</strong>, apresentando faixas
                             inéditas como <em>"Mentiras"</em>, <em>"Aurora"</em>, <em>"Irreversível"</em> e <em>"Trinta
-                                e Quatro Minutos"</em>.
+                                e Quatro Minutos e Descanso em Ti"</em>.
                         </p>
                     </div>
 
@@ -467,6 +504,38 @@
                                     hinos do underground cristão paraibano.</p>
                             </div>
 
+                            <!-- Item 2009 -->
+                            <div class="relative pl-10">
+                                <span
+                                    class="absolute left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-zinc-600 ring-4 ring-zinc-950"></span>
+                                <span class="text-xs font-bold text-zinc-400 uppercase tracking-widest">2009</span>
+                                <p class="text-sm text-zinc-300 mt-1">Show de lançamento oficial do Álbum Caminhos Incertos na casa de shows INTOCA</p>
+                            </div>
+
+                            <!-- Item 2012 -->
+                            <div class="relative pl-10">
+                                <span
+                                    class="absolute left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-zinc-600 ring-4 ring-zinc-950"></span>
+                                <span class="text-xs font-bold text-zinc-400 uppercase tracking-widest">2012</span>
+                                <p class="text-sm text-zinc-300 mt-1">Banda destaque na rede social de música Palco Principal;</p>
+                            </div>
+
+                            <!-- Item 2013 (Portugal) -->
+                            <div class="relative pl-10">
+                                <span
+                                    class="absolute left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-zinc-600 ring-4 ring-zinc-950"></span>
+                                <span class="text-xs font-bold text-zinc-400 uppercase tracking-widest">2013</span>
+                                <p class="text-sm text-zinc-300 mt-1">Uma das bandas vencedoras pela votação do público para tocar em Portugal no Festival Musa Cascais, mas, não houve o acerto logística para ida da banda.</p>
+                            </div>
+
+                            <!-- Item 2013 (POGO PUB) -->
+                            <div class="relative pl-10">
+                                <span
+                                    class="absolute left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-zinc-600 ring-4 ring-zinc-950"></span>
+                                <span class="text-xs font-bold text-zinc-400 uppercase tracking-widest">2013</span>
+                                <p class="text-sm text-zinc-300 mt-1">Uma das sorteadas para tocar no MINI Festival de Sobrevivência da Casa de Shows POGO PUB.</p>
+                            </div>
+
                             <!-- Item 2 -->
                             <div class="relative pl-10">
                                 <span
@@ -490,6 +559,14 @@
                                     PB, unindo clássicos de 2008 e músicas inéditas.</p>
                             </div>
 
+                            <!-- Item 2026 (Rádio ASCENDFM) -->
+                            <div class="relative pl-10">
+                                <span
+                                    class="absolute left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-zinc-600 ring-4 ring-zinc-950"></span>
+                                <span class="text-xs font-bold text-amberMetal uppercase tracking-widest">2026</span>
+                                <p class="text-sm text-zinc-300 mt-1">Cruzamos uma fronteira continental tendo nossas músicas tocadas na rádio norte-americana ASCENDFM no programa Rock of Ages Show da host Kate Hart Nardone;</p>
+                            </div>
+
                             <!-- Item 4 -->
                             <div class="relative pl-10">
                                 <span
@@ -498,7 +575,7 @@
                                     Produção</span>
                                 <h4 class="font-heading text-lg text-white uppercase">2º Álbum de Estúdio</h4>
                                 <p class="text-sm text-zinc-300 mt-1">Gravação da nova safra: <em>Mentiras, Aurora,
-                                        Irreversível</em> e <em>Trinta e Quatro Minutos</em>.</p>
+                                        Irreversível</em>, <em>Trinta e Quatro Minutos</em> e <em>Descanso em Ti</em>.</p>
                             </div>
                         </div>
                     </div>
@@ -1016,6 +1093,17 @@
                                 </button>
                             </div>
                         </div>
+                            <div
+                                class="p-3.5 rounded-xl bg-zinc-950 border border-crimson/25 flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span
+                                        class="w-7 h-7 rounded-lg bg-crimson/20 text-crimson font-heading font-bold text-sm flex items-center justify-center">V</span>
+                                    <span class="font-heading text-lg text-white uppercase tracking-wide">Descanso em Ti</span>
+                                </div>
+                                <span class="text-xs text-amberMetal font-semibold uppercase tracking-wider flex items-center gap-1">
+                                    <i class="fa-solid fa-compact-disc"></i> Nova
+                                </span>
+                            </div>
                     </div>
 
                     <div
@@ -1331,7 +1419,8 @@
             iframe.src = `https://www.youtube.com/embed/kC--PnpDY4o?start=${seconds}&autoplay=1&rel=0`;
 
             if (badge) {
-                badge.textContent = `Tocando: ${label}`;
+                currentChapterLabel = label;
+                badge.textContent = chapterText(label);
             }
 
             document.querySelectorAll('.setlist-btn').forEach(btn => {
@@ -1341,7 +1430,9 @@
                 btnElement.classList.add('active-chapter');
             }
 
-            showToast(`Pulando para: ${label}`);
+            showToast(currentLang === 'en'
+                ? `Jumping to: ${label.replace('(Inédita)', '(Unreleased)')}`
+                : `Pulando para: ${label}`);
         }
 
         // Função para tocar faixa inédita a partir dos cards da discografia 2026
@@ -1371,7 +1462,7 @@
 
         // Copiar Release e Contato Rápido para Contratantes / Imprensa
         function copyPressRelease() {
-            const releaseText = `BANDA LEGADEMA — RELEASE & CONTATO OFICIAL (JOÃO PESSOA - PB)
+            const releaseText = currentLang === 'en' ? RELEASE_EN : `BANDA LEGADEMA — RELEASE & CONTATO OFICIAL (JOÃO PESSOA - PB)
 Estilo: Rock Cristão / Post-Hardcore / Screamo / Metalcore / New Metal.
 
 SOBRE A BANDA:
@@ -1390,7 +1481,7 @@ CONTATO PARA SHOWS E IMPRENSA:
 
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(releaseText).then(() => {
-                    showToast('Release oficial e contatos copiados para a área de transferência!');
+                    showToast(tr('Release oficial e contatos copiados para a área de transferência!'));
                 }).catch(() => {
                     fallbackCopyText(releaseText);
                 });
@@ -1411,7 +1502,7 @@ CONTATO PARA SHOWS E IMPRENSA:
                 document.execCommand('copy');
                 showToast('Release oficial e contatos copiados para a área de transferência!');
             } catch (err) {
-                showToast('Não foi possível copiar automaticamente. Use os botões de contato.');
+                showToast(tr('Não foi possível copiar automaticamente. Use os botões de contato.'));
             }
 
             document.body.removeChild(textArea);
@@ -1423,13 +1514,13 @@ CONTATO PARA SHOWS E IMPRENSA:
             const modalTitle = document.getElementById('modal-title');
             const modalBody = document.getElementById('modal-body');
 
-            modalTitle.textContent = title;
+            modalTitle.textContent = tr(title);
             modalBody.innerHTML = `
                 <div class="space-y-4">
                     <div class="rounded-xl overflow-hidden border border-zinc-800 bg-black">
-                        <img src="${imgUrl}" onerror="this.src='https://placehold.co/1200x675/121216/e11d48?text=LEGADEMA+OFICIAL'" alt="${title}" class="w-full h-auto max-h-[60vh] object-contain mx-auto">
+                        <img src="${imgUrl}" onerror="this.src='https://placehold.co/1200x675/121216/e11d48?text=LEGADEMA+OFICIAL'" alt="${tr(title)}" class="w-full h-auto max-h-[60vh] object-contain mx-auto">
                     </div>
-                    <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">${caption}</p>
+                    <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">${tr(caption)}</p>
                     <div class="flex flex-wrap gap-3 pt-2">
                         <a href="https://www.instagram.com/bandalegadema" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-crimson text-white text-xs font-bold uppercase tracking-wider">
                             Ver mais no Instagram @bandalegadema
@@ -1440,6 +1531,7 @@ CONTATO PARA SHOWS E IMPRENSA:
                     </div>
                 </div>
             `;
+            translateModal();
             modal.classList.remove('hidden');
         }
 
@@ -1449,7 +1541,7 @@ CONTATO PARA SHOWS E IMPRENSA:
             const modalTitle = document.getElementById('modal-title');
             const modalBody = document.getElementById('modal-body');
 
-            modalTitle.textContent = 'Press Kit Oficial — Banda Legadema (2026)';
+            modalTitle.textContent = tr('Press Kit Oficial — Banda Legadema (2026)');
             modalBody.innerHTML = `
                 <div class="space-y-6 text-zinc-300">
                     <div class="p-5 rounded-xl bg-zinc-900 border border-crimson/30">
@@ -1490,6 +1582,7 @@ CONTATO PARA SHOWS E IMPRENSA:
                     </div>
                 </div>
             `;
+            translateModal();
             modal.classList.remove('hidden');
         }
 
@@ -1515,6 +1608,321 @@ CONTATO PARA SHOWS E IMPRENSA:
         }, { threshold: 0.12 });
 
         revealElements.forEach(el => revealObserver.observe(el));
+
+        // =====================================================================
+        // IDIOMAS (PT / EN) — o português é o texto original da página.
+        // Os textos em inglês ficam no dicionário abaixo; nada do HTML original é removido.
+        // =====================================================================
+        let currentLang = 'pt';
+        let currentChapterLabel = null;
+
+        const I18N_TXT = {
+            // Navegação
+            "Início": "Home",
+            "História & Retorno": "History & Comeback",
+            "Integrantes": "Members",
+            "Discografia & Vídeos": "Discography & Videos",
+            "Contato / Shows": "Contact / Shows",
+            "História & Retorno 2026": "History & Comeback 2026",
+            "Contato & Shows": "Contact & Shows",
+
+            // Toast / Modal
+            "Ação concluída com sucesso!": "Action completed successfully!",
+            "Arquivo Oficial • Press Kit": "Official Archive • Press Kit",
+            "Visualização": "Preview",
+
+            // Hero
+            "Retorno Histórico 2026 • Novo Álbum em Produção": "Historic Comeback 2026 • New Album in Production",
+            "Rock Cristão • Post-Hardcore • Metalcore • New Metal": "Christian Rock • Post-Hardcore • Metalcore • New Metal",
+            "Assistir Show de Retorno (2026)": "Watch the Comeback Show (2026)",
+            "Contratar Show / Press Kit": "Book a Show / Press Kit",
+            "Álbum Caminhos Incertos": "Album Caminhos Incertos",
+            "12 ANOS": "12 YEARS",
+            "De Hiato (2014–2026)": "Of Hiatus (2014–2026)",
+            "Retorno Toca do Sapo": "Toca do Sapo Comeback",
+            "2º ÁLBUM": "2ND ALBUM",
+            "Inéditas em Estúdio": "Unreleased Studio Tracks",
+
+            // História / Biografia
+            "Biografia & Trajetória": "Biography & Journey",
+            "A Força do Underground Paraibano Está de Volta": "The Strength of the Paraíba Underground Is Back",
+            "Já dividiu palco com nomes como:": "Has shared the stage with names like:",
+            "Cena Independente JP": "JP Independent Scene",
+            "Linha do Tempo Oficial": "Official Timeline",
+            "Álbum \"Caminhos Incertos\"": "Album \"Caminhos Incertos\"",
+            "Lançamento oficial com 11 faixas que se tornaram hinos do underground cristão paraibano.": "Official release with 11 tracks that became anthems of the Christian underground scene in Paraíba.",
+            "Show de lançamento oficial do Álbum Caminhos Incertos na casa de shows INTOCA": "Official launch show of the album Caminhos Incertos at the INTOCA concert venue",
+            "Banda destaque na rede social de música Palco Principal;": "Featured band on the music social network Palco Principal;",
+            "Uma das bandas vencedoras pela votação do público para tocar em Portugal no Festival Musa Cascais, mas, não houve o acerto logística para ida da banda.": "One of the winning bands, by public vote, to play in Portugal at the Musa Cascais Festival, but the logistics for the band's trip could not be arranged.",
+            "Uma das sorteadas para tocar no MINI Festival de Sobrevivência da Casa de Shows POGO PUB.": "One of the bands drawn to play at the MINI Survival Festival at the POGO PUB concert venue.",
+            "TV Tambaú & Último Show": "TV Tambaú & Last Show",
+            "Destaque televisivo com \"34 Minutos\" e encerramento de ciclo nos palcos em 2014, iniciando um hiato de 12 anos.": "TV spotlight with \"34 Minutos\" and the close of a cycle on stage in 2014, beginning a 12-year hiatus.",
+            "09 de Setembro de 2026": "September 9, 2026",
+            "O Retorno Histórico na Toca do Sapo": "The Historic Comeback at Toca do Sapo",
+            "Reencontro emocionante com os fãs em João Pessoa - PB, unindo clássicos de 2008 e músicas inéditas.": "An emotional reunion with fans in João Pessoa - PB, combining 2008 classics and unreleased songs.",
+            "Cruzamos uma fronteira continental tendo nossas músicas tocadas na rádio norte-americana ASCENDFM no programa Rock of Ages Show da host Kate Hart Nardone;": "We crossed a continental border, with our songs played on the North American radio station ASCENDFM on the Rock of Ages Show, hosted by Kate Hart Nardone;",
+            "Em Produção": "In Production",
+            "2º Álbum de Estúdio": "2nd Studio Album",
+
+            // Integrantes
+            "Line-Up Oficial 2026": "Official Line-Up 2026",
+            "Formação Atual": "Current Line-Up",
+            "A química original e a potência sonora por trás da nova era da Legadema. Clique para seguir cada integrante no Instagram.": "The original chemistry and the sonic power behind Legadema's new era. Click to follow each member on Instagram.",
+            "Fundador": "Founder",
+            "Vocal e Guitarra": "Vocals & Guitar",
+            "Fundador & Produtor Musical": "Founder & Music Producer",
+            "Cordas": "Strings",
+            "Guitarra e Backing Vocal": "Guitar & Backing Vocals",
+            "Riffs, Harmonias & Vocais de Apoio": "Riffs, Harmonies & Backing Vocals",
+            "Low-End": "Low-End",
+            "Baixo": "Bass",
+            "Peso, Groove & Sustentação Grave": "Heaviness, Groove & Low-End Support",
+            "Ritmo": "Rhythm",
+            "Bateria": "Drums",
+            "Breakdowns, Viradas & Energia": "Breakdowns, Fills & Energy",
+
+            // Vídeos
+            "Ao Vivo & Arquivos Oficiais": "Live & Official Archives",
+            "Vídeos & Show de Retorno": "Videos & Comeback Show",
+            "Clique em qualquer música do setlist abaixo do vídeo principal para pular diretamente para o momento exato do show na Toca do Sapo.": "Click any song in the setlist below the main video to jump straight to that exact moment of the Toca do Sapo show.",
+            "Show Completo • 09/09/2026": "Full Show • 09/09/2026",
+            "Legadema — Retorno após 12 anos (Ao vivo na Toca do Sapo)": "Legadema — Comeback after 12 years (Live at Toca do Sapo)",
+            "Tocando: Show Completo": "Playing: Full Show",
+            "Setlist Interativo": "Interactive Setlist",
+            "Clique p/ pular": "Click to jump",
+            "Nova": "New",
+            "Full Album • Estúdio (2008)": "Full Album • Studio (2008)",
+            "O registro de estreia na íntegra com todas as 11 faixas remasterizadas para audição completa.": "The debut record in full, with all 11 tracks remastered for complete listening.",
+            "Arquivo Histórico • TV (2013)": "Historic Archive • TV (2013)",
+            "Registro histórico na televisão paraibana antes do hiato de 12 anos, mostrando a identidade sonora da banda.": "Historic footage on Paraíba television before the 12-year hiatus, showing the band's sonic identity.",
+            "Legadema — Retorno após 12 anos - Ao vivo na Toca do Sapo (09/09/2026)": "Legadema - Comeback after 12 years - Live at Toca do Sapo (09/09/2026)",
+
+            // Discografia
+            "1º Álbum de Estúdio • 2008": "1st Studio Album • 2008",
+            "11 Faixas": "11 Tracks",
+            "(Acesso Livre - cover)": "(Acesso Livre - cover)",
+            "Em Gravação • Era 2026": "Recording • 2026 Era",
+            "2º Álbum (Inéditas)": "2nd Album (Unreleased)",
+            "Ouvir ao vivo": "Listen live",
+            "Acompanhe os bastidores de estúdio:": "Follow the studio behind the scenes:",
+
+            // Galeria
+            "Registros & Imprensa": "Records & Press",
+            "Galeria Visual & Press Kit": "Visual Gallery & Press Kit",
+            "Abrir Visualizador de Press Kit": "Open Press Kit Viewer",
+            "Palco • 2026": "Stage • 2026",
+            "Show de Retorno • 09/09/2026": "Comeback Show • 09/09/2026",
+            "Álbum • 2008": "Album • 2008",
+            "1º Álbum de Estúdio • 11 Faixas": "1st Studio Album • 11 Tracks",
+            "Arquivo • 2013": "Archive • 2013",
+            "Registro Histórico de Imprensa": "Historic Press Record",
+            "Retorno Histórico — Toca do Sapo (09/09/2026)": "Historic Comeback — Toca do Sapo (09/09/2026)",
+            "Registro oficial do reencontro da Legadema com o público de João Pessoa após 12 anos de hiato.": "Official record of Legadema's reunion with the João Pessoa audience after a 12-year hiatus.",
+            "Era Caminhos Incertos (2008)": "Caminhos Incertos Era (2008)",
+            "Arte e registro oficial do álbum de estreia que projetou a Legadema na cena underground nordestina.": "Artwork and official record of the debut album that launched Legadema onto the Northeast underground scene.",
+            "Arquivo TV Tambaú — 34 Minutos (2013)": "TV Tambaú Archive — 34 Minutos (2013)",
+            "Apresentação televisiva histórica em João Pessoa - PB registrando a energia da formação clássica.": "Historic TV performance in João Pessoa - PB capturing the energy of the classic line-up.",
+
+            // Contato
+            "Booking • Festivais • Eventos • Imprensa": "Booking • Festivals • Events • Press",
+            "Leve a Legadema Para o Seu Evento": "Bring Legadema to Your Event",
+            "Agenda aberta para shows, festivais independentes, eventos culturais e entrevistas. Entre em contato diretamente com a produção oficial da banda ou copie o release rápido abaixo.": "Calendar open for shows, independent festivals, cultural events and interviews. Contact the band's official production directly or copy the quick release below.",
+            "Shows & Produção (Alex Nicácio)": "Shows & Production (Alex Nicácio)",
+            "Instagram Oficial": "Official Instagram",
+            "E-mail Oficial & Imprensa": "Official E-mail & Press",
+            "Chamar no WhatsApp": "Message on WhatsApp",
+            "Copiar Release & Contato Rápido": "Copy Release & Quick Contact",
+            "Ficha Técnica - Release": "Fact Sheet - Release",
+            "Banda:": "Band:",
+            "Cidade / UF:": "City / State:",
+            "Gênero:": "Genre:",
+            "Post-Hardcore / Metalcore / Rock Cristão": "Post-Hardcore / Metalcore / Christian Rock",
+            "Formação:": "Line-Up:",
+            "Quarteto (Vocal/Guit, Guit, Baixo, Bat)": "Quartet (Vocals/Guitar, Guitar, Bass, Drums)",
+            "Discografia:": "Discography:",
+            "Caminhos Incertos (2008) + 2º Álbum (2026)": "Caminhos Incertos (2008) + 2nd Album (2026)",
+            "Produção / Booking:": "Production / Booking:",
+
+            // Footer
+            "João Pessoa - Paraíba, Brasil • Post-Hardcore / Metalcore / Rock Cristão": "João Pessoa - Paraíba, Brazil • Post-Hardcore / Metalcore / Christian Rock",
+            "© 2026 Banda Legadema. Todos os direitos reservados.": "© 2026 Legadema Band. All rights reserved.",
+
+            // Atributos (alt / aria-label / title)
+            "Legadema Início": "Legadema Home",
+            "Abrir Menu": "Open Menu",
+            "Banda Legadema ao vivo na Toca do Sapo 2026": "Legadema band live at Toca do Sapo 2026",
+            "LEGADEMA - Retorno 2026": "LEGADEMA - Comeback 2026",
+            "Voltar ao topo - Legadema": "Back to top - Legadema",
+            "Show Toca do Sapo 2026": "Toca do Sapo show 2026",
+            "Álbum Caminhos Incertos 2008": "Caminhos Incertos album 2008",
+            "Arquivo TV Tambaú 2013": "TV Tambaú archive 2013",
+            "WhatsApp Shows": "WhatsApp Shows",
+            "E-mail Oficial": "Official E-mail",
+
+            // Modais e avisos
+            "Press Kit Oficial — Banda Legadema (2026)": "Official Press Kit — Legadema Band (2026)",
+            "Release Oficial para Imprensa & Contratantes": "Official Release for Press & Bookers",
+            "Formação no Palco": "On-Stage Line-Up",
+            "Vocal e Guitarra (Fundador/Produtor)": "Vocals & Guitar (Founder/Producer)",
+            "Contatos Diretos (Booking)": "Direct Contacts (Booking)",
+            "Produção:": "Production:",
+            "Copiar Texto Completo": "Copy Full Text",
+            "Falar com Produção": "Talk to Production",
+            "Ver mais no Instagram @bandalegadema": "See more on Instagram @bandalegadema",
+            "Copiar Release Oficial": "Copy Official Release",
+            "Release oficial e contatos copiados para a área de transferência!": "Official release and contacts copied to the clipboard!",
+            "Não foi possível copiar automaticamente. Use os botões de contato.": "Could not copy automatically. Please use the contact buttons."
+        };
+
+        // Textos com marcação interna (negrito/itálico): chave = texto em português, valor = HTML em inglês
+        const I18N_HTML = {
+            "Diretamente de João Pessoa - Paraíba. Peso visceral, linhas melódicas marcantes e letras de fé e intensidade que atravessam gerações na cena underground independente.":
+                `Straight from <strong class="text-white font-medium">João Pessoa - Paraíba</strong>. Visceral heaviness, striking melodic lines and lyrics of faith and intensity that span generations in the independent underground scene.`,
+            "Nascida em João Pessoa - PB, a Legadema consolidou seu nome na cena rock/underground independente nordestina por unir peso extremo e sensibilidade melódica — transitando com naturalidade entre Post-Hardcore, Screamo, Metalcore e New Metal com temática cristã visceral e autêntica.":
+                `Born in <strong class="text-white">João Pessoa - PB</strong>, <strong class="text-white">Legadema</strong> made its name on the independent rock/underground scene of Brazil's Northeast by uniting extreme heaviness and melodic sensitivity — moving naturally between <span class="text-amberMetal font-medium">Post-Hardcore, Screamo, Metalcore and New Metal</span> with visceral, authentic Christian themes.`,
+            "Ao longo de sua caminhada, a banda conquistou o respeito do público e da cena local dividindo palco com grandes nomes nacionais e regionais como Rancore, Arsenic e Salomão do Reggae, além de marcar época com o álbum de estreia \"Caminhos Incertos\" (2008) e aparições na mídia paraibana, como na TV Tambaú.":
+                `Throughout its journey, the band earned the respect of the audience and the local scene by sharing the stage with major national and regional names such as <strong class="text-white">Rancore, Arsenic and Salomão do Reggae</strong>, as well as making history with its debut album <em>"Caminhos Incertos"</em> (2008) and appearances in the Paraíba media, such as on TV Tambaú.`,
+            "Após 12 anos de hiato desde sua última apresentação em 2014, a Legadema protagonizou um retorno histórico em 09 de setembro de 2026 no BrewPUB Toca do Sapo em João Pessoa. Agora, em plena atividade, a banda trabalha na gravação de seu segundo álbum de estúdio, apresentando faixas inéditas como \"Mentiras\", \"Aurora\", \"Irreversível\" e \"Trinta e Quatro Minutos e Descanso em Ti\".":
+                `After a <strong class="text-white">12-year hiatus</strong> since its last performance in 2014, Legadema staged a historic comeback on <strong class="text-crimson">September 9, 2026</strong> at the BrewPUB <strong class="text-white">Toca do Sapo</strong> in João Pessoa. Now fully active, the band is recording its <strong class="text-amberMetal">second studio album</strong>, presenting unreleased tracks such as <em>"Mentiras"</em>, <em>"Aurora"</em>, <em>"Irreversível"</em> and <em>"Trinta e Quatro Minutos e Descanso em Ti"</em>.`,
+            "Gravação da nova safra: Mentiras, Aurora, Irreversível, Trinta e Quatro Minutos e Descanso em Ti.":
+                `Recording the new batch: <em>Mentiras, Aurora, Irreversível</em>, <em>Trinta e Quatro Minutos</em> and <em>Descanso em Ti</em>.`,
+            "Com produção assinada pelo vocalista e guitarrista Alex Nicácio, o novo trabalho aprofunda o peso do metalcore moderno sem abrir mão das melodias marcantes apresentadas ao vivo no retorno de 2026:":
+                `Produced by vocalist and guitarist <strong class="text-white">Alex Nicácio</strong>, the new work deepens the heaviness of modern metalcore without giving up the striking melodies presented live at the 2026 comeback:`,
+            "Formada em João Pessoa (PB), a Legadema destaca-se na cena rock/underground por mesclar o peso do Metalcore, Post-Hardcore, Screamo e New Metal a melodias marcantes e letras de fé. Após marcar época com o álbum \"Caminhos Incertos\" (2008) e dividir palco com bandas como Rancore, Arsenic e Salomão do Reggae, o grupo encerrou um hiato de 12 anos em 09 de setembro de 2026 com um retorno histórico na Toca do Sapo (JP), preparando agora o lançamento de seu segundo álbum com as inéditas \"Mentiras\", \"Aurora\", \"Irreversível\" e \"Trinta e Quatro Minutos\".":
+                `Formed in João Pessoa (PB), <strong class="text-white">Legadema</strong> stands out on the rock/underground scene by blending the heaviness of Metalcore, Post-Hardcore, Screamo and New Metal with striking melodies and lyrics of faith. After making history with the album <em>"Caminhos Incertos"</em> (2008) and sharing the stage with bands such as <strong class="text-white">Rancore, Arsenic and Salomão do Reggae</strong>, the group ended a 12-year hiatus on September 9, 2026 with a historic comeback at Toca do Sapo (JP), and is now preparing the release of its second album with the unreleased songs <em>"Mentiras", "Aurora", "Irreversível"</em> and <em>"Trinta e Quatro Minutos"</em>.`
+        };
+
+        const RELEASE_EN = `LEGADEMA BAND — OFFICIAL RELEASE & CONTACT (JOÃO PESSOA - PB, BRAZIL)
+Style: Christian Rock / Post-Hardcore / Screamo / Metalcore / New Metal.
+
+ABOUT THE BAND:
+From João Pessoa - PB, Legadema unites visceral heaviness and striking melodic lines. Respected on the independent underground scene, it has shared the stage with names such as Rancore, Arsenic and Salomão do Reggae. After a 12-year hiatus (2014–2026), it returned to the stage on September 9, 2026 with a historic show at Toca do Sapo (JP) and is preparing its 2nd studio album with unreleased songs ('Mentiras', 'Aurora', 'Irreversível' and 'Trinta e Quatro Minutos').
+
+CURRENT LINE-UP:
+- Alex Nicácio: Vocals & Guitar (Founder and Producer) | @nicacioalexsandro
+- Armando Coelho: Guitar & Backing Vocals | @armandocoelho
+- Tiago Leon: Bass | @tiagoleon._
+- Valtércio Albuquerque: Drums | @valtercio_albuquerque
+
+CONTACT FOR SHOWS AND PRESS:
+- Production / Shows: Alex Nicácio — (83) 99603-7085 (WhatsApp: https://wa.me/5583996037085)
+- E-mail: bandalegadema@gmail.com
+- Instagram: @bandalegadema (https://www.instagram.com/bandalegadema)`;
+
+        const _norm = s => s.replace(/\s+/g, ' ').trim();
+        const _txtMap = new Map(Object.entries(I18N_TXT).map(([k, v]) => [_norm(k), v]));
+        const _htmlMap = new Map(Object.entries(I18N_HTML).map(([k, v]) => [_norm(k), v]));
+
+        // Traduz um texto avulso (usado em avisos e modais)
+        function tr(s) {
+            if (currentLang !== 'en' || !s) return s;
+            const v = _txtMap.get(_norm(s));
+            return v !== undefined ? v : s;
+        }
+
+        // Rótulo do capítulo do vídeo no idioma atual
+        function chapterText(label) {
+            return currentLang === 'en'
+                ? `Playing: ${label.replace('(Inédita)', '(Unreleased)')}`
+                : `Tocando: ${label}`;
+        }
+
+        // Localiza tudo o que é traduzível dentro de um elemento
+        function collectTargets(root) {
+            const out = [];
+            const claimed = new Set();
+            const els = [root, ...root.querySelectorAll('*')];
+            const skipTags = ['SCRIPT', 'STYLE', 'NOSCRIPT'];
+            els.forEach(el => {
+                if (skipTags.includes(el.tagName) || claimed.has(el)) return;
+
+                if (el.children.length > 0 && el !== document.body) {
+                    const en = _htmlMap.get(_norm(el.textContent));
+                    if (en !== undefined) {
+                        out.push({ type: 'html', el, pt: el.innerHTML, en });
+                        el.querySelectorAll('*').forEach(c => claimed.add(c));
+                        return;
+                    }
+                }
+
+                el.childNodes.forEach(node => {
+                    if (node.nodeType !== 3) return;
+                    const en = _txtMap.get(_norm(node.nodeValue));
+                    if (en !== undefined) out.push({ type: 'text', node, pt: node.nodeValue, en });
+                });
+
+                ['alt', 'title', 'aria-label'].forEach(attr => {
+                    if (!el.hasAttribute(attr)) return;
+                    const pt = el.getAttribute(attr);
+                    const en = _txtMap.get(_norm(pt));
+                    if (en !== undefined) out.push({ type: 'attr', el, attr, pt, en });
+                });
+            });
+            return out;
+        }
+
+        function applyTargets(targets, lang) {
+            targets.forEach(t => {
+                const useEn = lang === 'en';
+                if (t.type === 'html') {
+                    t.el.innerHTML = useEn ? t.en : t.pt;
+                } else if (t.type === 'text') {
+                    if (!t.node.parentNode) return;
+                    if (useEn) {
+                        const lead = t.pt.match(/^\s*/)[0];
+                        const trail = t.pt.match(/\s*$/)[0];
+                        t.node.nodeValue = lead + t.en + trail;
+                    } else {
+                        t.node.nodeValue = t.pt;
+                    }
+                } else if (t.type === 'attr') {
+                    t.el.setAttribute(t.attr, useEn ? t.en : t.pt);
+                }
+            });
+        }
+
+        // Traduz o conteúdo dinâmico do modal (Press Kit / imagem)
+        function translateModal() {
+            if (currentLang !== 'en') return;
+            applyTargets(collectTargets(document.getElementById('modal-body')), 'en');
+        }
+
+        const _staticTargets = collectTargets(document.body);
+        const _metaDesc = document.querySelector('meta[name="description"]');
+        const _metaDescPt = _metaDesc ? _metaDesc.getAttribute('content') : '';
+        const _metaDescEn = 'Official page of the band Legadema from João Pessoa - PB, Brazil. Post-Hardcore, Metalcore and Christian Rock. Historic 2026 comeback, discography, live videos and booking contact.';
+        const _titlePt = document.title;
+
+        function setLang(lang) {
+            currentLang = (lang === 'en') ? 'en' : 'pt';
+            try { localStorage.setItem('legadema-lang', currentLang); } catch (e) { }
+
+            applyTargets(_staticTargets, currentLang);
+
+            document.documentElement.lang = currentLang === 'en' ? 'en' : 'pt-BR';
+            document.title = currentLang === 'en' ? 'LEGADEMA | Official' : _titlePt;
+            if (_metaDesc) _metaDesc.setAttribute('content', currentLang === 'en' ? _metaDescEn : _metaDescPt);
+
+            // Selo "Tocando" do vídeo, caso já tenha sido alterado por um clique no setlist
+            const badge = document.getElementById('current-chapter-badge');
+            if (badge && currentChapterLabel) badge.textContent = chapterText(currentChapterLabel);
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                const active = btn.dataset.lang === currentLang;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+        }
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', () => setLang(btn.dataset.lang));
+        });
+
+        // Idioma salvo na última visita (padrão: português)
+        let _savedLang = 'pt';
+        try { _savedLang = localStorage.getItem('legadema-lang') || 'pt'; } catch (e) { }
+        setLang(_savedLang);
+
     </script>
 </body>
 
